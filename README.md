@@ -89,6 +89,9 @@ Lịch sử đơn hàng
 - Tìm kiếm và lọc sản phẩm
 - Sản phẩm tương tự theo danh mục
 
+Ảnh chính hiển thị sản phẩm
+![Architecture](docs/images/ProductDetail.png)
+
 Quản lý nhóm sản phẩm
 ![Architecture](docs/images/Admin_ProductModel.png)
 
@@ -380,9 +383,6 @@ Authorization: Bearer <access_token>
 - **N+1 Query Prevention** với @EntityGraph
 - **Single Query Aggregation** cho statistics
 
-## 👥 Contributors
-
-- Developer: [Your Name]
 
 ## 📝 License
 
