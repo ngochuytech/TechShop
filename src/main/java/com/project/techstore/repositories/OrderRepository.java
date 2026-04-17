@@ -31,7 +31,7 @@ public interface OrderRepository extends JpaRepository<Order, String> {
     @Query("SELECT COALESCE(SUM(o.totalPrice), 0) FROM Order o where o.status = 'DELIVERED'")
     Long sumTotalRevenue();
 
-    @Query(value = "SELECT * FROM Orders o ORDER BY created_at DESC LIMIT :limit", nativeQuery = true)
+    @Query(value = "SELECT * FROM orders o ORDER BY created_at DESC LIMIT :limit", nativeQuery = true)
     List<Order> findRecentOrders(@Param("limit") int limit);
 
     // Tính tổng doanh thu trong khoảng thời gian
