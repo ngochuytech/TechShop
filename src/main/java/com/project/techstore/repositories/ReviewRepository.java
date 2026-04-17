@@ -12,7 +12,7 @@ import java.util.List;
 
 public interface ReviewRepository extends JpaRepository<Review, String> {
 
-    @Query(value = "SELECT * FROM Reviews r ORDER BY r.created_at DESC LIMIT :limit", nativeQuery = true)
+    @Query(value = "SELECT * FROM reviews r ORDER BY r.created_at DESC LIMIT :limit", nativeQuery = true)
     List<Review> getRecentReviews(@Param("limit") int limit);
 
     List<Review> findByUserId(String userId);

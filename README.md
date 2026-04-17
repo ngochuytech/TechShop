@@ -4,6 +4,16 @@
 
 TechStore là hệ thống backend API RESTful cho một cửa hàng thương mại điện tử chuyên về sản phẩm công nghệ. Dự án được xây dựng với Spring Boot, cung cấp đầy đủ các chức năng quản lý sản phẩm, đơn hàng, khách hàng, khuyến mãi và nhiều tính năng khác.
 
+## Tài khoản test
+TK Admin
+Email: admin1@gmail.com
+password: admin123
+(Trang admin: ".../admin")
+
+TK User
+Email: user@gmail.com
+password: user123
+
 ## 🚀 Công nghệ sử dụng
 
 ### Backend Framework & Core
